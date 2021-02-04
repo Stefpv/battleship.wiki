@@ -1,6 +1,6 @@
 ### Roles
-<ins>Moderator: Jarek</ins>
-<ins>Author: Neel</ins>
-<ins>Reviewer: Isaac</ins>
-<ins>Scribe: Stefan</ins>
+<ins>Moderator: Jarek</ins><br>
+<ins>Author: Neel</ins><br>
+<ins>Reviewer: Isaac</ins><br>
+<ins>Scribe: Stefan</ins><br>
 
