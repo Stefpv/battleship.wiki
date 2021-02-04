@@ -12,7 +12,7 @@
 * Runthrough of our CRC card development<br>
 
 ### <ins>User Stories Accomplished This Iteration</ins>
-* As students, we want to make sure we clearly understand the project requirements in order to achieve the highest grades we can.
+* As students, we want to clearly understand the project requirements in order to achieve the highest grades we can.
 
 * As teammates we want to ensure we are all using the same Java SDK, JRE, and JVM versions (Java 11).
 
