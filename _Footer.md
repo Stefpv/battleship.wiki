@@ -1,1 +1,1 @@
-<center>CSCI 4448-5448-001</center>
+CSCI 4448-5448-001
