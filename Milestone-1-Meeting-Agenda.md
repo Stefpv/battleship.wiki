@@ -11,3 +11,5 @@
 * Explanation of our coding standard selection<br>
 * Software development methodology overview<br>
 * Runthrough of our CRC card development<br>
+
+### <ins>User Stories</ins>
