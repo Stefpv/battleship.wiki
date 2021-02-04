@@ -4,7 +4,6 @@
 * Scribe: Stefan<br>
 * Author: Neel<br>
 
-
 ### <ins>Agenda</ins>
 
 * Discuss process for deciding roles<br>
