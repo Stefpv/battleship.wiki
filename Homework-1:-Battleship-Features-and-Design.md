@@ -33,7 +33,7 @@ For example, the move ship feature increases both the playtime and strategic com
 
 2. Nuke Ship - As a player, I want to be rewarded for sinking two ships in a row without missing
 
-3. Move Ship - As a player, I want to move my ship to another location once there is only one hit remaining on that ship to make my opponent utilize a more in depth strategy. 
+3. Move Ship - As a player, I want to move my ship to another location once there is only one hit remaining on that ship to make my opponent utilize a more in-depth strategy. 
 
 4. UAV - As a game designer, I want to see more tactical tools given to players that allow them to see more of the board on an already well-designed game. 
 
@@ -46,10 +46,10 @@ For example, the move ship feature increases both the playtime and strategic com
 8. As a player, I would like to have the ability to unlock a radar feature that allows me to finish the game quicker by possibly finding the position of the last enemy ship.
 
 ### <ins>Meeting Schedule</ins>
-We will be meeting Saturdays from 13:00 - 15:00. This will allow us at least two hours a week to meet and work on our project. We already had a contiguous meeting time of 2 hours on Monday this week to complete this assignment. We both have flexible schedules and are already friends outside of school so we do not anticipate difficulty in meeting up. 
+We will be meeting Saturdays from 13:00 - 15:00. This will allow us at least two hours a week to meet and work on our project. We already had a contiguous meeting time of 2 hours on Monday this week to complete this assignment. We both have flexible schedules and are already friends outside of school, so we do not anticipate difficulty in meeting up. 
 
 ### <ins>Skillsets</ins>
-We have both completed internships and have already demonstrated outstanding work ethic to each other in our other courses. We both have strong programming backgrounds in c++, c, and python. Jarek has a strong organizational and leadership background, and Isaac has developed abstract analytical skills from his degree in mathematics. We overlap in a lot of skills, and our strengths supplement each other well. We have shared many classes together and many of us have strong skills in the following areas:
+We have both completed internships and have already demonstrated outstanding work ethic to each other in our other courses. We both have strong programming backgrounds in c++, c, and python. Jarek has a strong organizational and leadership background, and Isaac has developed abstract analytical skills from his degree in mathematics. We overlap in a lot of skills, and our strengths supplement each other well. We have shared many classes, and many of us have strong skills in the following areas:
 * Data Structures and Algorithms
 * Principles Programming Languages
 * Math and Statistics
@@ -57,5 +57,13 @@ We have both completed internships and have already demonstrated outstanding wor
 Neel and Stefan have with AI, Stefan has experience with machine learning models, and Neel has a cursory knowledge of JUnit and Java.
 
 ### <ins>Reflections</ins>
-1. What were some of the problems that you faced and how would you address this time in your own project?<br><br>
-We have faced a lack of communication with our teams in past projects, we intend to overcome this issue by having multiple means of communication via different software and hardware with which to communicate. We also intend to maintain communication beyond strictly project-related material in order to better understand each other’s situations as the semester progresses
+1. What were some of the problems you faced, and how would you address this time in your own project? <br><br>
+We have faced a lack of communication with our teams in past projects; we intend to overcome this issue by having multiple means of communication via different software and hardware with which to communicate. We also intend to maintain communication beyond strictly project-related material to understand better each other’s situations as the semester progresses.
+
+2. What were some of the tools you really liked/hated? <br><br>
+We all enjoy using python, c, c++, and a few different database modeling tools. We also tend to stay away from dense IDE’s but understand their relevance to current industry standards and are excited to learn how to use more tools. Although we usually prefer a simple text editor and a terminal. However, neither of us mind adding extra tools to our respective toolboxes, so we are excited to learn whatever comes our way. 
+
+3. What are some of your strong skills and what other skills would complement the ones you have? <br><br>
+Isaac has strong skills regarding the application of abstract thought to a project which are complemented well by Jarek’s ability to quickly learn and teach new technologies with which to carry out the implementation. 
+
+Jarek is highly organized, great with project management, and has great attention to detail. Additionally, he is a quick learner and can pick up new languages, technology, concepts quickly. Jarek sometimes misses the forest for the trees. Isaac’s background in abstract math complements this well to refocus us on the bigger picture. 
