@@ -6,6 +6,7 @@ Once per game, after two hits in a row, a random 4x4 block of space on the map i
 Unlocked after the attacker has sunk 2 ships. This feature allows the attacker to point at a location in the board and see if there is a ship in the adjacent positions.
 
 3. <ins>Move Ship</ins><br>
+Allows a defending player to move one of their ships before the opposing player attacks them. Each player can move their ship once per game.
 
 4. <ins>Nuke Ship</ins><br>
 If a player sinks two ships in a row without missing once, they will be given the option to nuke their opponent's last ship. If a player chooses to launch the nuke, this acts as a mercy rule since the player has already destroyed two ships without a miss. After dropping the nuke, the game ends, and the player who dropped it wins by default. 
