@@ -10,3 +10,4 @@ Author: Neel<br>
 Discuss process for deciding roles<br>
 Explanation of our coding standard selection<br>
 Software development methodology overview<br>
+Runthrough of our CRC card development<br>
