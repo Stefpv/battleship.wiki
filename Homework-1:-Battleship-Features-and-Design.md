@@ -54,8 +54,6 @@ We have both completed internships and have already demonstrated outstanding wor
 * Principles Programming Languages
 * Math and Statistics
 
-Neel and Stefan have with AI, Stefan has experience with machine learning models, and Neel has a cursory knowledge of JUnit and Java.
-
 ### <ins>Reflections</ins>
 1. What were some of the problems you faced, and how would you address this time in your own project? <br><br>
 We have faced a lack of communication with our teams in past projects; we intend to overcome this issue by having multiple means of communication via different software and hardware with which to communicate. We also intend to maintain communication beyond strictly project-related material to understand better each other’s situations as the semester progresses.
@@ -64,4 +62,5 @@ We have faced a lack of communication with our teams in past projects; we intend
 We all enjoy using python, c, c++, and a few different database modeling tools. We also tend to stay away from dense IDE’s but understand their relevance to current industry standards and are excited to learn how to use more tools. Although we usually prefer a simple text editor and a terminal. However, neither of us mind adding extra tools to our respective toolboxes, so we are excited to learn whatever comes our way. 
 
 3. What are some of your strong skills and what other skills would complement the ones you have? <br><br>
-Isaac has strong skills regarding the application of abstract thought to a project which are complemented well by Jarek’s ability to quickly learn and teach new technologies with which to carry out the implementation. Jarek is highly organized, great with project management, and has great attention to detail. Additionally, he is a quick learner and can pick up new languages, technology, concepts quickly. Jarek sometimes misses the forest for the trees. Isaac’s background in abstract math complements this well to refocus us on the bigger picture. 
+Isaac has strong skills regarding the application of abstract thought to a project which are complemented well by Jarek’s ability to quickly learn and teach new technologies with which to carry out the implementation. Jarek is highly organized, great with project management, and has great attention to detail. Additionally, he is a quick learner and can pick up new languages, technology, concepts quickly. Jarek sometimes misses the forest for the trees. Isaac’s background in abstract math complements this well to refocus us on the bigger picture. Neel and Stefan have with AI, Stefan has experience with machine learning models, and Neel has a cursory knowledge of JUnit and Java.
+
