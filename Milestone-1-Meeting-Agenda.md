@@ -6,3 +6,5 @@ Author: Neel<br>
 
 
 ### Agenda
+
+Discuss process for deciding roles<br>
