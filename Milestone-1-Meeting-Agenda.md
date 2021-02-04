@@ -7,4 +7,6 @@ Author: Neel<br>
 
 ### <ins>Agenda</ins>
 
-Discuss the process for deciding roles<br>
+Discuss process for deciding roles<br>
+Explanation of our coding standard selection<br>
+Software development methodology overview<br>
