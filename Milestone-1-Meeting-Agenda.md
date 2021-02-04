@@ -14,6 +14,6 @@
 
 ### <ins>User Stories</ins>
 
-* As budding software engineers, we want to make sure our agreements are in place in order to maximize our efficiency heading into a new project.<br>
+* As budding software engineers, we want to make sure our agreements are in place in order to maximize our efficiency heading into a new project.
 * As students, we want to make sure we clearly understand the project requirements in order to achieve the highest grades we can. 
 * As  
