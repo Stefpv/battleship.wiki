@@ -1,7 +1,7 @@
 ### <ins> Features </ins>
 1. <ins>UAV</ins><br>
 Once per game, after two hits in a row a random 4x4 block of space on the map is revealed to the player at the time of the second hit.
-<br>
+
 2. <ins>Radar</ins><br>
 3. <ins>Move Ship</ins><br>
 4. <ins>Nuke Ship</ins><br>
