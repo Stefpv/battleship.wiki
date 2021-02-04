@@ -1,1 +1,1 @@
-Welcome to the ooadTeam6 Battleship wiki!
+###Welcome to the ooadTeam6 Battleship wiki!
