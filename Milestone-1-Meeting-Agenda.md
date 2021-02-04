@@ -4,3 +4,5 @@
 <ins>Scribe</ins>: Stefan<br>
 <ins>Author</ins>: Neel<br>
 
+
+### Agenda
