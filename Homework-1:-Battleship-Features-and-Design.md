@@ -57,5 +57,5 @@ We have both completed internships and have already demonstrated outstanding wor
 Neel and Stefan have with AI, Stefan has experience with machine learning models, and Neel has a cursory knowledge of JUnit and Java.
 
 ### <ins>Reflections</ins>
-1. What were some of the problems that you faced and how would you address this time in your own project?
+1. What were some of the problems that you faced and how would you address this time in your own project?<br><br>
 We have faced a lack of communication with our teams in past projects, we intend to overcome this issue by having multiple means of communication via different software and hardware with which to communicate. We also intend to maintain communication beyond strictly project-related material in order to better understand each other’s situations as the semester progresses
