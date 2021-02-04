@@ -3,6 +3,7 @@
 Once per game, after two hits in a row a random 4x4 block of space on the map is revealed to the player at the time of the second hit.
 
 2. <ins>Radar</ins><br>
+Unlocked after 2 ships have been sunk by the attacker. This feature allows the attacker to point at a location in the board and see if there is a ship in the adjacent positions.
 
 3. <ins>Move Ship</ins><br>
 
