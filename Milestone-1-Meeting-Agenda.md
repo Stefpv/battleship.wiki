@@ -5,6 +5,6 @@ Scribe: Stefan<br>
 Author: Neel<br>
 
 
-### Agenda
+### <ins>Agenda</ins>
 
-Discuss process for deciding roles<br>
+Discuss the process for deciding roles<br>
