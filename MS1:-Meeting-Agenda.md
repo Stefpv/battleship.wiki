@@ -6,7 +6,7 @@
 
 ### <ins>Agenda</ins>
 
-* Discuss process for deciding roles<br>
+* Discuss design process<br>
 * Explanation of our coding standard selection<br>
 * Software development methodology overview<br>
 * Runthrough of our CRC card development<br>
