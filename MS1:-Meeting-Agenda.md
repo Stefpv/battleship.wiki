@@ -6,10 +6,10 @@
 
 ### <ins>Agenda</ins>
 
-* Discuss design process<br>
+* Discuss repo and design process<br>
 * Explanation of our coding standard selection<br>
 * Runthrough of our CRC card development<br>
-* Put antother bullet here<br>
+* Discuss role selection process here<br>
 
 ### <ins>User Stories Accomplished This Iteration</ins>
 * As teammates we want to ensure we are all using the same Java SDK, JRE, and JVM versions (Java 11).
