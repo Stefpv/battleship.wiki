@@ -8,6 +8,6 @@
 13 Feb 2021 - 207 Minutes - Player and Board.Java Testing and Implementation - Neel & Stefan.<br>
 14 Feb 2021 - 150 Minutes - Player and Board.Java Testing and Implementation - Neel & Stefan.<br>
 15 Feb 2021 - 150 Minutes - Ship.Java Testing and Implementation - Isaac & Jarek.<br>
-16 Feb 2021 - 90  Minutes - Player and Board.Java Testing and Implementation - Neel & Stefan.<br>
+16 Feb 2021 - 090 Minutes - Player and Board.Java Testing and Implementation - Neel & Stefan.<br>
 16 Feb 2021 - 120 Minutes - Documentation and Wiki - Isaac & Jarek.<br>
 
