@@ -5,7 +5,7 @@
 * Scribe:<br>
 * Author:<br>
 
-### <ins>Agenda</ins>
+#### <ins>Agenda</ins>
 
 * <br>
 * <br>
@@ -18,20 +18,20 @@
 * <br>
 
 # <ins>Planning Game</ins>
-### <ins>Release Planning</ins>
+#### <ins>Release Planning</ins>
 
-### <ins>Iteration Planning</ins>
+#### <ins>Iteration Planning</ins>
 
-### <ins>Summary</ins> 
+#### <ins>Summary</ins> 
 
 # <ins>Risk Assessment</ins>
 
 # <ins>Time Logs</ins>
-### <ins>Meeting Times</ins>
+#### <ins>Meeting Times</ins>
 * 13 Feb 2021 - 180 Minutes - IntelliJ, Git, JUnit, setup and configuration.<br>
 * 15 Feb 2021 - 120 Minutes - Pair Programming Assignments, Class and Task Delegation.<br>
 
-### <ins>Time Esimtates</ins>
+#### <ins>Time Esimtates</ins>
 * 5 Hours - Main.java <br>
 * 4 Hours - Ship.java <br>
 * 4 Hours - Player.java <br>
@@ -39,7 +39,7 @@
 * 0 Hours - Perks.java - NA for Milestone 2, not supposed to implement perks this iteration.<br>
 * 4 Hours - Git Wiki, Documentation, and Miscellaneous<br>
 
-### <ins>Actual Time Spent</ins>
+#### <ins>Actual Time Spent</ins>
 13 Feb 2021 - 207 Minutes - Player.java Testing and Implementation - Neel & Stefan.<br>
 14 Feb 2021 - 150 Minutes - Player.java Testing and Implementation - Neel & Stefan.<br>
 15 Feb 2021 - 150 Minutes - Ship.java Testing and Implementation - Isaac & Jarek.<br>
