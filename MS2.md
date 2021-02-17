@@ -17,7 +17,7 @@
 * <br>
 * <br>
 
-# <ins>Time Logs and Estimates</ins>
+# <ins>Time Logs</ins>
 ### <ins>Meeting Times</ins>
 * 13 Feb 2021 - 180 Minutes - IntelliJ, Git, JUnit, setup and configuration.<br>
 * 15 Feb 2021 - 120 Minutes - Pair Programming Assignments, Class and Task Delegation.<br>
