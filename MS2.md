@@ -16,9 +16,11 @@
 * <br>
 * <br>
 * <br>
-# <ins>User Stories</ins>
+
 # <ins>Planning Game</ins>
+
 # <ins>Risk Evaulation</ins>
+
 # <ins>Time Logs</ins>
 ### <ins>Meeting Times</ins>
 * 13 Feb 2021 - 180 Minutes - IntelliJ, Git, JUnit, setup and configuration.<br>
