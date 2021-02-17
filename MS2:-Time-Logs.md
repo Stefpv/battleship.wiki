@@ -3,6 +3,7 @@
 * 15 Feb 2021 - 120 Minutes - Pair Programming Assignments, Class and Task Delegation.<br>
 
 ### <ins>Time Esimtates</ins>
+* 4 Hours - Git Wiki <br>
 * 5 Hours - Main.java <br>
 * 4 Hours - Ship.java <br>
 * 4 Hours - Player.java <br>
