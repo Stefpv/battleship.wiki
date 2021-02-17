@@ -18,6 +18,11 @@
 * <br>
 
 # <ins>Planning Game</ins>
+### <ins>Release Planning</ins>
+
+### <ins>Iteration Planning</ins>
+
+### <ins>Summary</ins> 
 
 # <ins>Risk Assessment</ins>
 
