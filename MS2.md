@@ -19,6 +19,8 @@
 
 # <ins>Planning Game</ins>
 
+# <ins>Risk Assessment</ins>
+
 # <ins>Time Logs</ins>
 ### <ins>Meeting Times</ins>
 * 13 Feb 2021 - 180 Minutes - IntelliJ, Git, JUnit, setup and configuration.<br>
@@ -38,5 +40,3 @@
 15 Feb 2021 - 150 Minutes - Ship.java Testing and Implementation - Isaac & Jarek.<br>
 16 Feb 2021 - 090 Minutes - Player and Board.Java Testing and Implementation - Neel & Stefan.<br>
 16 Feb 2021 - 120 Minutes - Documentation and Wiki - Isaac & Jarek.<br>
-
-# <ins>Risk Assessment</ins>
