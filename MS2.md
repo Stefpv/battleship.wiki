@@ -25,9 +25,9 @@
 #### <ins>Summary</ins> 
 
 # <ins>Risk Assessment</ins>
-#### <ins>Project Risks</ins>
-#### <ins>No longer Relevant</ins>
-#### <ins>Mitigation Strategy</ins>
+#### <ins>Updated Risks</ins>
+#### <ins>Risks No longer Relevant</ins>
+#### <ins>Risk Mitigation Strategies</ins>
 
 # <ins>Time Logs</ins>
 #### <ins>Meeting Times</ins>
