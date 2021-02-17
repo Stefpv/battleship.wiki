@@ -6,10 +6,10 @@
 
 ### <ins>Agenda</ins>
 
-*<br>
-*<br>
-*<br>
-*<br>
+* <br>
+* <br>
+* <br>
+* <br>
 
 ### <ins>User Stories Accomplished This Iteration</ins>
 * <br>
