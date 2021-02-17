@@ -12,7 +12,7 @@
 * <br>
 * <br>
 
-### <ins>User Stories Accomplished This Iteration</ins>
+# <ins>User Stories</ins>
 * <br>
 * <br>
 * <br>
