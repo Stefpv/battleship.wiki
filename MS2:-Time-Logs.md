@@ -3,12 +3,12 @@
 * 15 Feb 2021 - 120 Minutes - Pair Programming Assignments, Class and Task Delegation.<br>
 
 ### <ins>Time Esimtates</ins>
-* 4 Hours - Git Wiki <br>
 * 5 Hours - Main.java <br>
 * 4 Hours - Ship.java <br>
 * 4 Hours - Player.java <br>
 * 4 Hours - Board.java - Board class has been tabled for now. We may revisit later.<br>
 * 0 Hours - Perks.java - NA for Milestone 2, not supposed to implement perks this iteration.<br>
+* 4 Hours - Git Wiki, Documentation, and Miscellaneous<br>
 
 ### <ins>Actual Time Spent</ins>
 13 Feb 2021 - 207 Minutes - Player.java Testing and Implementation - Neel & Stefan.<br>
