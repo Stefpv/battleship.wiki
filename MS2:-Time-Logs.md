@@ -4,9 +4,9 @@
 
 ### <ins>Time Esimtates</ins>
 * 5 Hours - Main.java <br>
-* 2 Hours - Ship.java <br>
+* 4 Hours - Ship.java <br>
 * 4 Hours - Player.java <br>
-* 3 Hours - Board.java - Board class has been tabled for now. We may revisit later.<br>
+* 4 Hours - Board.java - Board class has been tabled for now. We may revisit later.<br>
 * 0 Hours - Perks.java - NA for Milestone 2, not supposed to implement perks this iteration.<br>
 
 ### <ins>Actual Time Spent</ins>
