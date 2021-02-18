@@ -48,3 +48,4 @@
 15 Feb 2021 - 150 Minutes - Ship.java Testing and Implementation - Isaac & Jarek.<br>
 16 Feb 2021 - 090 Minutes - Player and Board.Java Testing and Implementation - Neel & Stefan.<br>
 16 Feb 2021 - 120 Minutes - Documentation and Wiki - Isaac & Jarek.<br>
+17 Feb 2021 - 270 Minutes - Player.java Testing and Implementation - Neel & Stefan.<br>
