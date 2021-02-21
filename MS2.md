@@ -58,10 +58,12 @@ As stated previously, even though our Player class functions well for placing an
 This will be fixed in our next iteration by bringing back the Board class, which will keep track of each ship's location and be aware of which specific ship it's dealing with. This approach enables us to inflict damage on a particular ship whenever it is hit.
 
 Overall, our risk mitigation strategies going forward will be as follows:
-* Continue with TDD JUnit testing and ensuring full test coverage. 
+* Continue with TDD and JUnit testing while ensuring 100% test coverage. 
 * Bring back the board class to facilitate better cooperation between classes.
 * Place major emphasis on persevering the single responsibility principle.
-* Ensure our classes continue to be highly cohesive and loosly coupled. 
+* Ensure our classes continue to be highly cohesive and loosely coupled.
+
+ 
 # <ins>Time Logs</ins>
 #### <ins>Meeting Times</ins>
 * 13 Feb 2021 - 180 Minutes - IntelliJ, Git, JUnit, setup and configuration.<br>
