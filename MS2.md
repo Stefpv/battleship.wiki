@@ -23,7 +23,7 @@
 
 # <ins>Planning Game</ins>
 #### <ins>Release Planning</ins>
-For milestone two, our release planning mainly revolved around building out the JUnit tests for our classes. We followed the instructions and concepts demonstrated in the 'Bowling Kata' video we watched during class. This way, we could ensure that our tests would fail, allowing us to have tests in place before writing the code. As a result, we could quickly build out our battleship infrastructure while ensuring full JUnit test coverage. 
+For milestone two, our release planning mainly revolved around building out the JUnit tests for our classes. We followed the instructions and concepts demonstrated in the 'Bowling Kata' video we watched during class. This way, we could ensure that our tests would fail, allowing us to have tests in place before writing the code. As a result, we could quickly build out our battleship infrastructure while ensuring full JUnit test coverage. From here, we split into pairs. Neel and Stefan took responsibility for the player and board classes. Similarly, Isaac and Jarek took responsibility for the ship class and documentation. Since user I/O and Perks are not requirements for this milestone, we left the main class and the perks class in the brainstorm and backlog column of our Kanban board.
 
 #### <ins>Iteration Planning</ins>
 
