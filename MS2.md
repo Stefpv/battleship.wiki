@@ -7,10 +7,12 @@
 
 #### <ins>Agenda</ins>
 
-* <br>
-* <br>
-* <br>
-* <br>
+* Review new classes and implementations <br>
+* Show JUnit testing with 100% Coverage <br>
+* Review Planning Game and User Stories <br>
+* Review Risks <br>
+* Review planning for next iteration <br>
+* Feedback <br>
 
 # <ins>User Stories</ins>
 * <br>
