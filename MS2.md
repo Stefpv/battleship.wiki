@@ -14,7 +14,7 @@
 * Review planning for next iteration <br>
 * Feedback <br>
 
-# <ins>User Stories</ins>
+# <ins>User Stories Accomplished This Iteration</ins>
 * <br>
 * <br>
 * <br>
