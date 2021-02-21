@@ -34,8 +34,8 @@ Additionally, we wanted to ensure that everything is reviewed and well tested be
 
 Once the tasks were assigned to each pair and the branches checked out from the main branch, we began to estimate the time it would take for our tasks. We annotated our time estimates and actual time spent in the Time Logs section of this wiki page. 
 
-We all agreed to trust the process and stick to it. By the end of the week, we had our classes implemented with 100% JUnit test coverage. 
 #### <ins>Summary</ins> 
+Even though none of us had ever practiced this sort of TDD, where the developers write the test before the code, we all agreed to trust the process and stick to it. By the end of the week, we had our classes implemented with 100% JUnit test coverage. 
 
 # <ins>Risk Assessment</ins>
 #### <ins>Project Risks</ins>
