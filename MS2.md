@@ -26,7 +26,13 @@
 For milestone two, our release planning mainly revolved around building out the JUnit tests for our classes. We followed the instructions and concepts demonstrated in the 'Bowling Kata' video we watched during class. This way, we could ensure that our tests would fail, allowing us to have tests in place before writing the code. As a result, we could quickly build out our battleship infrastructure while ensuring full JUnit test coverage. From here, we split into pairs. Neel and Stefan took responsibility for the player and board classes. Similarly, Isaac and Jarek took responsibility for the ship class and documentation. Since user I/O and Perks are not requirements for this milestone, we left the main class and the perks class in the brainstorm and backlog column of our Kanban board.
 
 #### <ins>Iteration Planning</ins>
+For this iteration, we immediately paired off into groups of two. Isaac and Jarek paired off to work on the ship class and documentation. Neel and Stefan paired off to work on the player and board classes. We knew that we had to ensure 100% testing coverage, so our first action item was to build out the testing suites for all of our classes and ensure 100% test coverage before writing any actual code. 
 
+Additionally, we wanted to ensure that everything is reviewed and well tested before committing changes to our master branch. The system we came up with was to create new branches for each pair per milestone. This branching style worked well for us, and we'll continue to utilize this feature for future milestones. 
+
+Once the tasks were assigned to each pair and the branches checked out from the main branch, we began to estimate the time it would take for our tasks. We annotated our time estimates and actual time spent in the Time Logs section of this wiki page. 
+
+We all agreed to trust the process and stick to it. By the end of the week, we had our classes implemented with 100% JUnit test coverage. 
 #### <ins>Summary</ins> 
 
 # <ins>Risk Assessment</ins>
