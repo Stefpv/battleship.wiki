@@ -15,9 +15,11 @@
 * Feedback <br>
 
 # <ins>User Stories Accomplished This Iteration</ins>
-* <br>
-* <br>
-* <br>
+* As developers we ant to ensure that our code is well tested so we mitigate the risk of bugs as the project scales. <br>
+* As a team we want to ensure our project is well documented so we don't have knowledge gaps in our documentation. <br>
+* As a team we want to have exhaustive code reviews so we can ensure we are following our own standards. <br>
+* As developers we want to continue TDD so we can spend more time coding and less time debugging. <br>
+
 
 # <ins>Planning Game</ins>
 #### <ins>Release Planning</ins>
