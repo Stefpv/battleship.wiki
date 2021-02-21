@@ -75,7 +75,7 @@ Overall, our risk mitigation strategies going forward will be as follows:
 * 5 Hours - Main.java <br>
 * 4 Hours - Ship.java <br>
 * 4 Hours - Player.java <br>
-* 4 Hours - Board.java - Board resides in player class; we are it its own class in the next iteration.<br>
+* 4 Hours - Board.java - The board resides in the player class; it will be its own class in the next iteration.<br>
 * 0 Hours - Perks.java - NA for Milestone 2, not supposed to implement perks this iteration.<br>
 * 4 Hours - Git Wiki, Documentation, and Miscellaneous<br>
 
