@@ -62,8 +62,9 @@ Overall, our risk mitigation strategies going forward will be as follows:
 * Bring back the board class to facilitate better cooperation between classes.
 * Place major emphasis on persevering the single responsibility principle.
 * Ensure our classes continue to be highly cohesive and loosely coupled.
-* Pay special attention to classes that become bloated while looking for decoupling opportunities 
- 
+* Pay special attention to class bloat while looking for additional decoupling opportunities.
+* Continue to refactor, streamline, and test exhaustively as possible.  
+
 # <ins>Time Logs</ins>
 #### <ins>Meeting Times</ins>
 * 13 Feb 2021 - 180 Minutes - IntelliJ, Git, JUnit, setup and configuration.<br>
