@@ -86,3 +86,4 @@ Overall, our risk mitigation strategies going forward will be as follows:
 16 Feb 2021 - 090 Minutes - Player and Board.Java Testing and Implementation - Neel & Stefan.<br>
 16 Feb 2021 - 120 Minutes - Documentation and Wiki - Isaac & Jarek.<br>
 17 Feb 2021 - 270 Minutes - Player.java Testing and Implementation - Neel & Stefan.<br>
+20 Feb 2021 - 120 Minutes - Documentation, UML, and wiki updates - Isaac & Jarek.
