@@ -23,7 +23,7 @@
 
 # <ins>Planning Game</ins>
 #### <ins>Release Planning</ins>
-For milestone two our release planning largely 
+For milestone two, our release planning mainly revolved around building out the JUnit tests for our classes. We followed the instructions and concepts demonstrated in the 'Bowling Kata' video we watched during class. This way, we could ensure that our tests would fail, allowing us to have tests in place before writing the code. As a result, we could quickly build out our battleship infrastructure while ensuring full JUnit test coverage. 
 
 #### <ins>Iteration Planning</ins>
 
