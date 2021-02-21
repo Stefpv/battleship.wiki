@@ -50,7 +50,7 @@ So, even though our Player class functions well for placing and determining wher
 Last, Record is an inner class of Player. We are currently writing tests for Record's methods in PlayerTest, so it has tests for Player's methods and Record's methods. After looking at our UML diagram, we realized that our tests should be entirely separated by class for better organization.
 
 #### <ins>Risks No longer Relevant</ins>
-Not applicable for this milestone, we still have plenty of risks to go around, and they are all relevant. 
+Not applicable for this milestone, we still have plenty of risks to go around, and they are all relevant. As an aside, we are currently discussing tabling the move ship perk because it introduces a sizeable amount of complexity to our implementation. We may bring back cannibalize ship for our fourth perk in place of move ship. If this ends up being the case, the move ship perk will be no longer relevant. 
 
 #### <ins>Risk Mitigation Strategies</ins>
 As stated previously, even though our Player class functions well for placing and determining where a ship is, they have no way of knowing which ship we are dealing with. 
