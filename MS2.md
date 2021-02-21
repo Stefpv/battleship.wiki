@@ -39,6 +39,15 @@ Even though none of us had ever practiced this sort of TDD, where the developers
 
 # <ins>Risk Assessment</ins>
 #### <ins>Project Risks</ins>
+At the onset of this iteration, we decided not to have the ship know its location per the feedback we received in milestone one. Our initial decision was to implement a board class. However, our initial idea of how the board class would work made us think it did not warrant its own class. 
+
+However, as we approached the weekend, we were noticing that player class was becoming pretty large. Additionally, we also realized that this implementation also violated the single-responsibility principle. In the next iteration, we decided to bring back the board class. 
+
+Since we got rid of the board class, we created a 2d array of zeros that would keep track of the ships' positions. This was enough for this class to work since the Player class function setShip() can place ships on the board by changing a zero to a one, and the hit() function can determine if there is a ship (1) or not (0) at a particular position in the enemy's board. However, we missed the fact that the Ship class can not keep track of a specific ship's location.
+
+So, even though our Player class functions well for placing and determining where a ship is, they have no way of knowing which ship we are dealing with; this is a problem since we can't inflict damage on them. This will be fixed in our next iteration, most likely by re-adding the Board class, which will keep track of each ship's location and be aware of which specific ship it's dealing with. That will enable us to inflict damage on a particular ship whenever it is hit.
+
+Last, Record is an inner class of Player. We are currently writing tests for Record's methods in PlayerTest, so it has tests for Player's methods and Record's methods. After looking at our UML diagram, we realized that our tests should be entirely separated by class for better organization.
 #### <ins>Risks No longer Relevant</ins>
 #### <ins>Risk Mitigation Strategies</ins>
 
