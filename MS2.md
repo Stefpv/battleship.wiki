@@ -37,7 +37,7 @@
 #### <ins>Meeting Times</ins>
 * 13 Feb 2021 - 180 Minutes - IntelliJ, Git, JUnit, setup and configuration.<br>
 * 15 Feb 2021 - 120 Minutes - Pair Programming Assignments, Class and Task Delegation.<br>
-* 20 Feb 2021 - 130 Minutes - Discuss planning game and merge pair-programming branches into the master branch. 
+* 20 Feb 2021 - 130 Minutes - Discuss planning game, merge pairwise repo branches into the master branch. 
 
 #### <ins>Time Esimtates</ins>
 * 5 Hours - Main.java <br>
