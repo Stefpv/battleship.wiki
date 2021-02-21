@@ -53,6 +53,11 @@ Last, Record is an inner class of Player. We are currently writing tests for Rec
 Not applicable for this milestone, we still have plenty of risks to go around, and they are all relevant. 
 
 #### <ins>Risk Mitigation Strategies</ins>
+As stated previously, even though our Player class functions well for placing and determining where a ship is, they have no way of knowing which ship we are dealing with. 
+
+This will be fixed in our next iteration by bringing back the Board class, which will keep track of each ship's location and be aware of which specific ship it's dealing with. This approach enables us to inflict damage on a particular ship whenever it is hit.
+
+Overall, our risk mitigation strategies going forward will be as follows:
 
 # <ins>Time Logs</ins>
 #### <ins>Meeting Times</ins>
