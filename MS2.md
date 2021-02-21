@@ -48,7 +48,10 @@ Since we got rid of the board class, we created a 2d array of zeros that would k
 So, even though our Player class functions well for placing and determining where a ship is, they have no way of knowing which ship we are dealing with; this is a problem since we can't inflict damage on them. This will be fixed in our next iteration, most likely by re-adding the Board class, which will keep track of each ship's location and be aware of which specific ship it's dealing with. That will enable us to inflict damage on a particular ship whenever it is hit.
 
 Last, Record is an inner class of Player. We are currently writing tests for Record's methods in PlayerTest, so it has tests for Player's methods and Record's methods. After looking at our UML diagram, we realized that our tests should be entirely separated by class for better organization.
+
 #### <ins>Risks No longer Relevant</ins>
+Not applicable for this milestone, we still have plenty of risks to go around, and we think they are all relevant. 
+
 #### <ins>Risk Mitigation Strategies</ins>
 
 # <ins>Time Logs</ins>
