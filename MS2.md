@@ -62,7 +62,7 @@ Overall, our risk mitigation strategies going forward will be as follows:
 * Bring back the board class to facilitate better cooperation between classes.
 * Place major emphasis on persevering the single responsibility principle.
 * Ensure our classes continue to be highly cohesive and loosely coupled.
-
+* Pay special attention to classes that become bloated while looking for decoupling opportunities 
  
 # <ins>Time Logs</ins>
 #### <ins>Meeting Times</ins>
