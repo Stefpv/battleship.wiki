@@ -13,6 +13,9 @@
 2. Sinking ships via hitting the captain's quarters.
 
 #### <ins>Use Case Descriptions</ins>
+<ins> Original Requirements </ins><br>
+<ins> New Requirements </ins><br>
+
 
 ### <ins> Stefan & Isaac </ins>
 <ins> Original Requirements </ins>
@@ -24,3 +27,5 @@
 2. tbd
 
 #### <ins>Use Case Descriptions</ins>
+<ins> Original Requirements </ins><br>
+<ins> New Requirements </ins><br>
