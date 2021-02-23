@@ -22,7 +22,9 @@ For our first use case from the original requirements, we chose the sinking a sh
 For our second use case from the original requirements, we chose the winning a game (Opponent's Surrender) use case. To cause an opponent's surrender, the player must sink all of the opponent's ships. An opponent's surrender happens when the player has fully depleted all of their opponent's health across their three ships. Once this happens, the player wins the game, and their opponent loses. As a result, our diagram must account for this by checking that all ships have been sunk, which causes the player to win, and the opponent to lose.
 
 <ins>*New Requirements*</ins><br>
-For our first use case from the new requirements, we chose sinking ships via hitting the captain's quarters. In this use case, if the player hits the captain's quarters two times in a row, the ship sinks. The only ship that is an exception here is the minesweeper. The minesweeper ship sinks if the captain's quarters are hit once. As a result, our diagram must account for this by checking the type of ship and checking if the hit location was indeed the captain's quarters. Additionally, if the captain's quarters of the minesweeper are hit once, the ship sinks. In contrast, the battleship and destroyer captain's quarters must be hit twice to cause a sink. 
+For our first use case from the new requirements,
+
+For our second use case from the new requirements, we chose sinking ships via hitting the captain's quarters. In this use case, if the player hits the captain's quarters two times in a row, the ship sinks. The only ship that is an exception here is the minesweeper. The minesweeper ship sinks if the captain's quarters are hit once. As a result, our diagram must account for this by checking the type of ship and checking if the hit location was indeed the captain's quarters. Additionally, if the captain's quarters of the minesweeper are hit once, the ship sinks. In contrast, the battleship and destroyer captain's quarters must be hit twice to cause a sink. 
 
 ### <ins> Stefan & Isaac </ins>
 <ins>*Original Requirements*</ins>
