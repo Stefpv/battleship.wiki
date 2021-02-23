@@ -6,7 +6,7 @@
 ### <ins>Neel & Jarek</ins>
 <ins> Original Requirements </ins>
 1. Sinking a ship.
-2. Winning a game (Oppoenet Surrenders)
+2. Winning a game (Opponent's Surrender)
 
 <ins> New Requirements </ins><br>
 1. Finding ships with sonar pulses. 
