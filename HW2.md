@@ -41,4 +41,5 @@ For our second use case from the new requirements, we chose sinking ships via hi
 
 #### <ins>Use Case Descriptions</ins>
 <ins>*Original Requirements*</ins><br>
+
 <ins>*New Requirements*</ins><br>
