@@ -3,7 +3,7 @@
 * Stefan & Isaac
 
 ## <ins>User Stories</ins>
-#### <ins>***Neel & Jarek***</ins>
+#### <ins>Neel & Jarek</ins>
 <ins> Original Requirements </ins>
 1. tbd
 2. tbd
