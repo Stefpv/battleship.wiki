@@ -21,14 +21,14 @@ For our second use case from the original requirements, we chose the winning a g
 <ins>*New Requirements*</ins><br>
 
 ### <ins> Stefan & Isaac </ins>
-<ins> Original Requirements </ins>
+<ins>*Original Requirements*</ins>
 1. tbd
 2. tbd
 
-<ins> New Requirements </ins><br>
+<ins>*New Requirements*</ins><br>
 1. tbd
 2. tbd
 
 #### <ins>Use Case Descriptions</ins>
-<ins> Original Requirements </ins><br>
-<ins> New Requirements </ins><br>
+<ins>*Original Requirements*</ins><br>
+<ins>*New Requirements*</ins><br>
