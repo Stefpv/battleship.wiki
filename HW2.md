@@ -12,6 +12,9 @@
 1. Finding ships with sonar pulses. 
 2. Sinking ships via hitting the captain's quarters.
 
+<ins>*Sequence Diagram*</ins><br>
+* tbd
+
 #### <ins>Use Case Descriptions</ins>
 <ins>*Original Requirements*</ins><br>
 For our first use case from the original requirements, we chose the sinking a ship use case.  For sinking a ship, the player needs to damage their opponent's ship enough to cause it to sink. However, this use case varies based on the type of ship. The minesweeper, destroyer, and battleship respectively have two, three, and four bars of health. As a result, our diagram must account for this by checking the type of ship and its remaining health. When a particular ship's health has been fully depleted, the ship will then sink.
@@ -29,6 +32,10 @@ For our first use case from the new requirements, we chose sinking ships via hit
 <ins>*New Requirements*</ins><br>
 1. tbd
 2. tbd
+
+
+<ins>*Sequence Diagram*</ins><br>
+* tbd
 
 #### <ins>Use Case Descriptions</ins>
 <ins>*Original Requirements*</ins><br>
