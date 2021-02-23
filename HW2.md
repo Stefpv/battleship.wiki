@@ -4,7 +4,7 @@
 
 ## <ins>Use Cases</ins>
 ### <ins>Neel & Jarek</ins>
-<ins> Original Requirements </ins>
+<ins>*Original Requirements*</ins>
 1. Sinking a ship.
 2. Winning a game (Opponent's Surrender)
 
