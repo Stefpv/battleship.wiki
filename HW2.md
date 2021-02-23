@@ -2,7 +2,7 @@
 * Neel & Jarek
 * Stefan & Isaac
 
-## <ins>User Stories</ins>
+## <ins>Use Cases</ins>
 ### <ins>Neel & Jarek</ins>
 <ins> Original Requirements </ins>
 1. Sinking a ship.
