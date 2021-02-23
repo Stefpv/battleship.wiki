@@ -13,7 +13,7 @@
 2. Sinking ships via hitting the captain's quarters.
 
 <ins>*Sequence Diagram*</ins><br>
-* tbd
+* Winning a game i.e forcing the opponent's surrender.
 
 #### <ins>Use Case Descriptions</ins>
 <ins>*Original Requirements*</ins><br>
