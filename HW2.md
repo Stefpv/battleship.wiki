@@ -12,6 +12,10 @@
 1. Finding ships with sonar pulses. 
 2. Sinking ships via hitting the captain's quarters.
 
+#### <ins>Use Case Descriptions</ins>
+
+
+
 ### <ins> Stefan & Isaac </ins>
 <ins> Original Requirements </ins>
 1. tbd
