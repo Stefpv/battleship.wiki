@@ -1,8 +1,8 @@
-# <ins> Pairs </ins>
+## <ins> Pairs </ins>
 * Neel & Jarek
 * Stefan & Isaac
 
-# <ins>User Stories</ins>
+## <ins>User Stories</ins>
 ### Neel & Jarek
 
 ### Stefan & Isaac
