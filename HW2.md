@@ -8,17 +8,17 @@
 1. Sinking a ship.
 2. Winning a game (Opponent's Surrender)
 
-<ins> New Requirements </ins><br>
+<ins>*New Requirements*</ins><br>
 1. Finding ships with sonar pulses. 
 2. Sinking ships via hitting the captain's quarters.
 
 #### <ins>Use Case Descriptions</ins>
-<ins> Original Requirements </ins><br>
+<ins>*Original Requirements*</ins><br>
 For our first use case from the original requirements, we chose the sinking a ship use case.  For sinking a ship, the player needs to damage their opponent's ship enough to cause it to sink. However, this use case varies based on the type of ship. The minesweeper, destroyer, and battleship respectively have two, three, and four bars of health. As a result, our diagram must account for this by checking the type of ship and its remaining health. When a particular ship's health has been fully depleted, the ship will then sink.
 
 For our second use case from the original requirements, we chose the winning a game (Opponent's Surrender) use case. To cause an opponent's surrender, the player must sink all of the opponent's ships. An opponent's surrender happens when the player has fully depleted all of their opponent's health across their three ships. Once this happens, the player wins the game, and their opponent loses.
 
-<ins> New Requirements </ins><br>
+<ins>*New Requirements*</ins><br>
 
 ### <ins> Stefan & Isaac </ins>
 <ins> Original Requirements </ins>
