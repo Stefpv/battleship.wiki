@@ -3,6 +3,9 @@
 * Stefan & Isaac
 
 ## <ins>User Stories</ins>
-### Neel & Jarek
+### <ins> Neel & Jarek </ins>
 
-### Stefan & Isaac
+### <ins> Neel & Jarek </ins>
+
+### <ins> Stefan & Isaac </ins>
+
