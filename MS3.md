@@ -15,6 +15,7 @@
 * Feedback <br>
 
 # <ins>User Stories Accomplished This Iteration</ins>
+* As budding OOP developers, we want to ensure our system is highly cohesive and loosely coupled.
 * As students we want to ensure that we are meeting the new battleship requirements. <br>
 * As new developers, we want to ensure that our code is well tested, so we mitigate bug risks as the project scales. <br>
 * As a team, we want to ensure our project is well documented, so we don't have knowledge gaps in our documentation. <br>
