@@ -63,6 +63,7 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 # <ins>Time Logs</ins>
 
 #### <ins>Meeting Times</ins>
+28 Feb 2021 - 030 Minutes - Initial milestone meetup, figure out tasks and responsiblities for this iteration. 
 
 #### <ins>Time Esimtates</ins>
 
