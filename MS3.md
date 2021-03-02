@@ -39,6 +39,7 @@ We all agreed that once each pair had a working branch with 100% testing coverag
 Again, Once the tasks were assigned to each pair and the branches checked out from the main branch, we began to estimate the time it would take for our tasks. We annotated our time estimates and actual time spent in the Time Logs section of this wiki page.
 
 #### <ins>Summary</ins> 
+Now that we are more familiar with TDD, it has become a crucial part of our workflow. The process has already proved itself after the previous milestone, so we want to continue practicing TDD as our project continues to scale with each milestone. 
 
 # <ins>Risk Assessment</ins>
 #### <ins>Project Risks</ins>
@@ -56,6 +57,7 @@ Overall, our risk mitigation strategies going forward will be as follows:
 * Continue to refactor, streamline, and test exhaustively as possible.  
 
 # <ins>Time Logs</ins>
+
 #### <ins>Meeting Times</ins>
 
 #### <ins>Time Esimtates</ins>
