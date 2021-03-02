@@ -51,14 +51,14 @@ Generally, as our system continues to scale, so will the complexity and risk pot
 Our primary risk from the previous milestone was the board and player being tightly coupled. We have since decoupled the board from the player class, ensuring the player class no longer violates the single responsibility principle.  Additionally, as we learned from our previous mistake, we decided to implement a separate perks class to ensure that SRP is maintained throughout the system. As a result, we can conclude the risk of the player class violating SRP and the player class becoming a 'god' class is now no longer relevant. 
 
 #### <ins>Risk Mitigation Strategies</ins>
-
-
-Overall, our risk mitigation strategies going forward will be as follows:
+Similar to the previous milestone, our risk mitigation strategy going forward is as follows:
 * Continue with TDD and JUnit testing while ensuring 100% test coverage. 
 * Place major emphasis on persevering the single responsibility principle.
 * Ensure our classes continue to be highly cohesive and loosely coupled.
 * Pay special attention to class bloat while looking for additional decoupling opportunities.
-* Continue to refactor, streamline, and test exhaustively as possible.  
+* Continue to refactor, streamline, and test exhaustively as possible. 
+* Conduct exhaustive code reviews before merging pairwise development branches into the master branch. 
+* Make continuous backups of the master branch to have a copy of it to fall back on if necessary. 
 
 # <ins>Time Logs</ins>
 
