@@ -48,9 +48,7 @@ Homework 3 yielded some valuable insights into our current system design. It was
 Generally, as our system continues to scale, so will the complexity and risk potential. Overall, we need to be cognisant of having exhaustive testing sweet as we continue to add additional features and classes to our battleship implementation. We now realize the utility of TDD, and the fact that it mitigates risk so well drives us to make our tests more exhaustive. After all, an ounce of prevention is worth a pound of cure. 
 
 #### <ins>Risks No longer Relevant</ins>
-Our primary risk from the previous milestone was the board and player being tightly coupled. We have since decoupled the board from the player class, ensuring the player class no longer violates the single responsibility principle.  Additionally, as we learned from our previous mistake, we decided to implement a separate perks class to ensure that SRP is maintained throughout the system. 
-
-As a result, we can conclude the risk of the player class violating SRP and the player class becoming a 'god' class is now no longer relevant. 
+Our primary risk from the previous milestone was the board and player being tightly coupled. We have since decoupled the board from the player class, ensuring the player class no longer violates the single responsibility principle.  Additionally, as we learned from our previous mistake, we decided to implement a separate perks class to ensure that SRP is maintained throughout the system. As a result, we can conclude the risk of the player class violating SRP and the player class becoming a 'god' class is now no longer relevant. 
 
 #### <ins>Risk Mitigation Strategies</ins>
 
