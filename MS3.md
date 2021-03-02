@@ -24,7 +24,7 @@
 
 # <ins>Planning Game</ins>
 #### <ins>Release Planning</ins>
-For milestone three,
+For milestone 3, our release planning mainly revolved around decoupling the board class from the player class. Additionally, we planned to implement the new requirements while ensuring 100% test coverage. We also planned to bring in a new 'Perks' class which would house the sonar pulse requirement while also giving us a class to house the additional perks we brainstormed in homework 1. With these plans in place, we again split into pairs and began building our tests to continue the practice of TDD. 
 
 #### <ins>Iteration Planning</ins>
 For this iteration,
