@@ -45,6 +45,8 @@ Now that we are more familiar with TDD, it has become a crucial part of our work
 #### <ins>Project Risks</ins>
 Homework 3 yielded some valuable insights into our current system design. It was clear that the board class should be decoupled from the player class. The project risks in iteration primarily manifest in the interaction between the classes. For example, if the player activates the sonar pulse, the need to decide which ship to activate it from, and then the ship's placement determines which part of the board is revealed by the ship. This type of multi-class interaction requires balance, and we should mitigate risk accordingly. 
 
+Generally, as our system continues to scale, so will the complexity and risk potential. Overall, we need to be cognisant of having exhaustive testing sweet as we continue to add additional features and classes to our battleship implementation. We now realize the utility of TDD, and the fact that it mitigates risk so well drives us to make our tests more exhaustive. After all, an ounce of prevention is worth a pound of cure. 
+
 #### <ins>Risks No longer Relevant</ins>
 
 #### <ins>Risk Mitigation Strategies</ins>
