@@ -26,6 +26,8 @@
 #### <ins>Release Planning</ins>
 For milestone 3, our release planning mainly revolved around decoupling the board class from the player class. Additionally, we planned to implement the new requirements while ensuring 100% test coverage. We also planned to bring in a new 'Perks' class which would house the sonar pulse requirement while also giving us a class to house the additional perks we brainstormed in homework 1. With these plans in place, we again split into pairs and began building our tests to continue the practice of TDD. 
 
+We split into pairs, with Neel and Stefan taking the player class to continue decoupling and implementing a separate board class. Isaac and Jarek took the Perks class, updating the ship class and continuing our process of documentation.  We then opened up issues on our Kanban board and assigned them accordingly. 
+
 #### <ins>Iteration Planning</ins>
 For this iteration,
 
