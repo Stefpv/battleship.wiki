@@ -2,7 +2,7 @@
 #### <ins>Roles</ins>
 * Moderator: <br>
 * Reviewer: <br>
-* Scribe: <br>
+* Scribe: Neel <br>
 * Author: Jarek<br>
 
 #### <ins>Agenda</ins>
