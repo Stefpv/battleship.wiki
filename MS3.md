@@ -29,7 +29,13 @@ For milestone 3, our release planning mainly revolved around decoupling the boar
 We split into pairs, with Neel and Stefan taking the player class to continue decoupling and implementing a separate board class. Isaac and Jarek took the Perks class, updating the ship class and continuing our process of documentation.  We then opened up issues on our Kanban board and assigned them accordingly. 
 
 #### <ins>Iteration Planning</ins>
-For this iteration,
+We agreed to continue our TDD practice for this iteration while ensuring each of our classes maintains the single responsibility principle and 100% testing coverage.  Neel and Stefan continued their work on decoupling the board class from the player class, and Isaac and Jarek took the new Perks class along with documentation. 
+
+We backed up the master branch from our previous milestone before starting our work to ensure we still had a copy of the master branch we could revert to if anything crazy happened during this iteration. 
+
+We all agreed that once each pair had a working branch with 100% testing coverage, the other pair would conduct the code review before merging the pair's branch into the master branch. 
+
+Again, Once the tasks were assigned to each pair and the branches checked out from the main branch, we began to estimate the time it would take for our tasks. We annotated our time estimates and actual time spent in the Time Logs section of this wiki page.
 
 #### <ins>Summary</ins> 
 
