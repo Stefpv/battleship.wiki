@@ -64,7 +64,7 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 
 #### <ins>Meeting Times</ins>
 28 Feb 2021 - 030 Minutes - Initial milestone meetup, figure out tasks and responsiblities for this iteration.
-01 Mar 2021 - 240 Minutes - Reincorporate Board class and refactore Player class accordingly.
+01 Mar 2021 - 240 Minutes - Reincorporate Board class and refractor Player class accordingly. - Neel & Stefan
 
 #### <ins>Time Esimtates</ins>
 
