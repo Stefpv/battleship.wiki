@@ -69,9 +69,9 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 
 
 #### <ins>Time Esimtates</ins>
-Refactor Board and Player classes - 4 hours
-Update Ship class - 3 hours
-Add/Test new requirements - 2 hours.
+Refactor Board and Player classes - 4 hours <br>
+Update Ship class - 3 hours <br>
+Add/Test new requirements - 2 hours. <br>
 
 
 #### <ins>Actual Time Spent</ins>
