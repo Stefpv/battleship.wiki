@@ -63,15 +63,15 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 # <ins>Time Logs</ins>
 
 #### <ins>Meeting Times</ins>
-28 Feb 2021 - 030 Minutes - Initial milestone meetup, figure out tasks and responsiblities for this iteration.
-03 Mar 2021 - 060 Minutes - Project sync and progress checks.
-04 Mar 2021 - 090 Minutes - Final milestone repo meetup: Merge branches, cross t's, and dot i's. Tag repo for submission.
+28 Feb 2021 - 030 Minutes - Initial milestone meetup, decide tasks and responsiblities for this iteration. <br>
+03 Mar 2021 - 060 Minutes - Project sync and progress checks. <br>
+04 Mar 2021 - 090 Minutes - Final milestone repo meetup: Merge branches and tag repo for submission. <br>
 
 
 #### <ins>Time Esimtates</ins>
 
 
 #### <ins>Actual Time Spent</ins>
-01 Mar 2021 - 240 Minutes - Refactor Board and Player classes. - Neel & Stefan.
-01 Mar 2021 - 120 Minutes - Update wiki and docs - Isaac and Jarek 
+01 Mar 2021 - 240 Minutes - Refactor Board and Player classes. - Neel & Stefan. <br>
+01 Mar 2021 - 120 Minutes - Update wiki and docs - Isaac and Jarek <br>
 02 Mar 2021 - 120 Minutes - Update ship classes for integration into board classes - Isaac & Jarek.
