@@ -72,6 +72,6 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 
 
 #### <ins>Actual Time Spent</ins>
-01 Mar 2021 - 240 Minutes - Reincorporate Board class and refractor Player class accordingly. - Neel & Stefan.
+01 Mar 2021 - 240 Minutes - Refactor Board and Player classes. - Neel & Stefan.
 01 Mar 2021 - 120 Minutes - Update wiki and docs - Isaac and Jarek 
 02 Mar 2021 - 120 Minutes - Update ship classes for integration into board classes - Isaac & Jarek.
