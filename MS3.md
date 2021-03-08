@@ -69,9 +69,12 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 
 
 #### <ins>Time Esimtates</ins>
+Refactor Board and Player classes - 4 hours
+Update Ship class - 3 hours
+Add/Test new requirements - 2 hours.
 
 
 #### <ins>Actual Time Spent</ins>
-01 Mar 2021 - 240 Minutes - Refactor Board and Player classes. - Neel & Stefan. <br>
 01 Mar 2021 - 120 Minutes - Update wiki and docs - Isaac and Jarek <br>
+01 Mar 2021 - 240 Minutes - Refactor Board and Player classes. - Neel & Stefan. <br>
 02 Mar 2021 - 120 Minutes - Update ship classes for integration into board classes - Isaac & Jarek.
