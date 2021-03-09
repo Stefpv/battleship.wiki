@@ -77,4 +77,5 @@ Add/Test new requirements - 2 hours. <br>
 #### <ins>Actual Time Spent</ins>
 01 Mar 2021 - 120 Minutes - Update wiki and docs - Isaac and Jarek <br>
 01 Mar 2021 - 240 Minutes - Refactor Board and Player classes. - Neel & Stefan. <br>
-02 Mar 2021 - 120 Minutes - Update ship classes for integration into board classes - Isaac & Jarek.
+02 Mar 2021 - 120 Minutes - Update ship classes for integration into board classes - Isaac & Jarek. <br>
+03 Mar 2021 - 360 Minutes - Refactor Board class, integrate Ship class, and create Sonar - Neel & Stefan
