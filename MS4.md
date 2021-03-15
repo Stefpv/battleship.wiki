@@ -15,7 +15,15 @@
 * Feedback <br>
 
 # <ins>User Stories Accomplished This Iteration</ins>
+*As we continue to learn about OOAD, we want to ensure our system does not violate any OOAD design principles.
 
+*As aspiring software developers, we want to ensure that our system meets the defined system requirements.
+
+*As our system grows, we want to ensure we have high cohesion and loose coupling.
+
+*As developers, we want to ensure our code with well-tested via TDD. 
+
+*As OOAD practitioners, we want to ensure new features added to our system are open to extension but closed to modification.
 
 # <ins>Planning Game</ins>
 #### <ins>Release Planning</ins>
