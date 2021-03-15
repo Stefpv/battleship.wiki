@@ -3,7 +3,7 @@
 * Moderator: Stefan<br>
 * Author: Neel<br>
 * Reviewer: Jarek<br>
-* Scribe: Neel <br>
+* Scribe: Isaac<br>
 
 #### <ins>Agenda</ins>
 
