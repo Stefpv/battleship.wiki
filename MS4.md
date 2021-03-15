@@ -23,7 +23,11 @@
 
 # <ins>Planning Game</ins>
 #### <ins>Release Planning</ins>
+For milestone 4, our release planning entails first prioritizing the features annotated in the requirements document. We want to ensure that these features are implemented with regard to high cohesion and loose coupling. Our second priority is to start implementing a sufficient main method to start testing inter-class communication to identify potential edge cases we have yet to account for. 
 
+So far, we'll need to do some refactoring in the ship class to accommodate the submarine. Additionally, this entails that we also extend our board class to account for scenarios where a submarine resides underneath a ship. 
+
+For this milestone, we agreed to split into pairs again. However, because this milestone requires that several classes communicate with one another, we decided to approach this milestone as a team of four rather than two pairs.  We believe this strategy allows us to quickly set up git branches for testing inter-class communication. Additionally, each team member will be well-informed throughout the iteration of this milestone. 
 #### <ins>Iteration Planning</ins>
 
 #### <ins>Summary</ins> 
