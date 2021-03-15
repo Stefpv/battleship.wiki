@@ -28,7 +28,13 @@ For milestone 4, our release planning entails first prioritizing the features an
 So far, we'll need to do some refactoring in the ship class to accommodate the submarine. Additionally, this entails that we also extend our board class to account for scenarios where a submarine resides underneath a ship. 
 
 For this milestone, we agreed to split into pairs again. However, because this milestone requires that several classes communicate with one another, we decided to approach this milestone as a team of four rather than two pairs.  We believe this strategy allows us to quickly set up git branches for testing inter-class communication. Additionally, each team member will be well-informed throughout the iteration of this milestone. 
+
 #### <ins>Iteration Planning</ins>
+Similar to milestone 3, we agreed to continue our TDD practice for this iteration. This practice has worked out very well for us because it allows us to identify potential bugs more or less before they occur. Additionally, after milestone three, we are well postured to ensure that our classes do not violate the SRP. 
+
+We agreed to work as a group of four in this iteration due to the requirements' increased complexity. For example, we see the space laser perk interacting with both the player class and board class while belonging to the perks class. We felt working within this type of complexity was better suited for a single team of four rather than two teams of two.
+
+Similar to milestone 3, we agreed to stick with our strategy of setting up a pseudo-master branch which we have named developM4. We set more git branches for the team from our development branch to test inter-class communication and implement the new requirements.
 
 #### <ins>Summary</ins> 
 
