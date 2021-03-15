@@ -1,8 +1,8 @@
 # <ins>Meeting Agenda</ins>
 #### <ins>Roles</ins>
 * Moderator: Stefan<br>
-* Author: Neel<br>
-* Reviewer: Jarek<br>
+* Author: Jarek<br>
+* Reviewer: Neel<br>
 * Scribe: Isaac<br>
 
 #### <ins>Agenda</ins>
