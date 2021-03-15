@@ -37,7 +37,8 @@ We agreed to work as a group of four in this iteration due to the requirements' 
 Similar to milestone 3, we agreed to stick with our strategy of setting up a pseudo-master branch which we have named developM4. We set more git branches for the team from our development branch to test inter-class communication and implement the new requirements.
 
 #### <ins>Summary</ins> 
-
+We will continue to practice TDD while implementing the new requirements. Additionally, we are setting up additional git branches for testing inter-class communication. Last, we want to ensure that our system reflects OOAD practices and standards as the system continues to scale.
+ 
 # <ins>Risk Assessment</ins>
 #### <ins>Project Risks</ins>
 
