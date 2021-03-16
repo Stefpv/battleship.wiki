@@ -41,6 +41,11 @@ We will continue to practice TDD while implementing the new requirements. Additi
  
 # <ins>Risk Assessment</ins>
 #### <ins>Project Risks</ins>
+This milestone entails some of the more complex features we have yet to encounter. For example, the space laser perk must interact with both the player and the board. Additionally, the ships and submarines must also be able to move on the board. As a result, we need to ensure our classes can communicate efficiently while also ensuring that our system follows all of the OOAD principles and practices we have learned about. 
+
+As the system becomes more complex, so does the testing. As a result, another risk is implementing tests that can test an interaction across multiple classes. Therefore, we also need to ensure that the tests we implement via TDD also test interactions across several classes. We see these two risks as the most significant project risks going into milestone 4. 
+
+Ultimately, because our system becomes much more dynamic with each iteration, we need to ensure that our testing suite also keeps up with the pace of the features we implement as our system continues to scale.
 
 #### <ins>Risks No longer Relevant</ins>
 
