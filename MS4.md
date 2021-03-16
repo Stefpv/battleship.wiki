@@ -7,7 +7,7 @@
 
 #### <ins>Agenda</ins>
 
-* Review new classes, requirements, and implementations <br>
+* Review requirements, interactions, and implementations <br>
 * Show JUnit testing with 100% Coverage <br>
 * Review Planning Game and User Stories <br>
 * Review Risks <br>
