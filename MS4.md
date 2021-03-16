@@ -45,7 +45,7 @@ This milestone entails some of the more complex features we have yet to encounte
 
 As the system becomes more complex, so does the testing. As a result, another risk is implementing tests that can test an interaction across multiple classes. Therefore, we also need to ensure that the tests we implement via TDD also test interactions across several classes. We see these two risks as the most significant project risks going into milestone 4. 
 
-Ultimately, because our system becomes much more dynamic with each iteration, we need to ensure that our testing suite also keeps up with the pace of the features we implement as our system continues to scale.
+Ultimately, because our system becomes much more dynamic with each iteration, we need to ensure that our testing suite also keeps up with the pace of the features we implement as our system continues to scale. Last, some of our solutions in milestone three were a bit hacky and consisted of some dirty prototyping. We want to develop more concise solutions to replace these hacky ones to ensure our code continues to be open to extension and closed to modification.
 
 #### <ins>Risks No longer Relevant</ins>
 
