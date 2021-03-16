@@ -48,6 +48,7 @@ As the system becomes more complex, so does the testing. As a result, another ri
 Ultimately, because our system becomes much more dynamic with each iteration, we need to ensure that our testing suite also keeps up with the pace of the features we implement as our system continues to scale. Last, some of our solutions in milestone three were a bit hacky and consisted of some dirty prototyping. We want to develop more concise solutions to replace these hacky ones to ensure our code continues to be open to extension and closed to modification.
 
 #### <ins>Risks No longer Relevant</ins>
+We managed to reconcile many of our risks illustrated in milestone two going into milestone three. This has postured to extend our class better to account for the requirements in milestone four. Due to this milestone's increased complexity, there isn't any risk that is no longer relevant as we need to consider all of them to ensure our system stays within OOAD practices and principles. 
 
 #### <ins>Risk Mitigation Strategies</ins>
 Similar to the previous milestone, our risk mitigation strategy going forward is as follows:
