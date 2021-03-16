@@ -52,10 +52,11 @@ We managed to reconcile many of our risks illustrated in milestone two going int
 
 #### <ins>Risk Mitigation Strategies</ins>
 Similar to the previous milestone, our risk mitigation strategy going forward is as follows:
+* Set up additional intermediate git branches for testing inter-class communications.
+* Set up a pseudo-master branch to better avoid merge conflicts when merging into the master branch.
 * Continue with TDD and JUnit testing while ensuring 100% test coverage. 
 * Place major emphasis on persevering the single responsibility principle.
 * Ensure our classes continue to be highly cohesive and loosely coupled.
-* Pay special attention to class bloat while looking for additional decoupling opportunities.
 * Continue to refactor, streamline, and test exhaustively as possible. 
 * Conduct exhaustive code reviews before merging pairwise development branches into the master branch. 
 * Make continuous backups of the master branch to have a copy of it to fall back on if necessary. 
