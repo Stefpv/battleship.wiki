@@ -63,7 +63,9 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 
 # <ins>Time Logs</ins>
 #### <ins>Meeting Times</ins>
-16 March 2021 - 090 minutes - Team sync, discuss milestone 4 strategy, and delegates tasks.
+15 March 2021 - 090 minutes - Team sync, discuss milestone 4 strategy, and delegates tasks.
+16 March 2021 - 180 minutes - Team sync, branch and repo managment.
+
 #### <ins>Time Esimtates</ins>
 
 #### <ins>Actual Time Spent</ins>
