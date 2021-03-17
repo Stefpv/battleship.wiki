@@ -69,4 +69,5 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 #### <ins>Time Esimtates</ins>
 
 #### <ins>Actual Time Spent</ins>
-15 March 2021 - 300 minutes - Refactor board and ship class interactions.<br>
+15 March 2021 - 300 minutes - Refactor board and ship class interactions - Neel & Stefan. <br>
+16 March 2021 - 240 minutes - Update wiki, timelogs, and repo managment - Isaac & Jarek. <br>
