@@ -61,11 +61,11 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 * Conduct exhaustive code reviews before merging pairwise development branches into the master branch. 
 * Make continuous backups of the master branch to have a copy of it to fall back on if necessary. 
 
+# <ins>Time Logs</ins>
 #### <ins>Time Esimtates</ins>
 05 hours - Implement new requirements.<br>
 10 hours - Refactor code to accomodate new requirements.<br>
 
-# <ins>Time Logs</ins>
 #### <ins>Meeting Times</ins>
 15 March 2021 - 090 minutes - Team sync, discuss milestone 4 strategy, and delegates tasks.<br>
 16 March 2021 - 180 minutes - Team sync, branch and repo managment.<br>
