@@ -74,4 +74,4 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 15 March 2021 - 300 minutes - Refactor board and ship class interactions - Neel & Stefan. <br>
 16 March 2021 - 240 minutes - Update wiki, timelogs, and repo managment - Isaac & Jarek. <br>
 17 March 2021 - 200 minutes - Refactoring, brainstorm applicable design patterns - Everyone. <br>
-18 March 2021 - 180 minutes - More refactoring - Everyone. <br>
+18 March 2021 - 180 minutes - More refactoring, making tests for new requirements. - Everyone. <br>
