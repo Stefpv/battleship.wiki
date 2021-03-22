@@ -77,4 +77,5 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 18 March 2021 - 180 minutes - More refactoring, making tests for new requirements. - Everyone <br>
 19 March 2021 - 240 minutes - Refactoring, testing, and debugging. - Everyone <br>
 20 March 2021 - 480 minutes - Refactoring, testing, and debugging. - Everyone <br>
+21 March 2021 - 450 minutes - Finalizing code and repo for milestone submission. - Everyone <br>
 
