@@ -58,6 +58,12 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 06 hours - Tests, error handling, edge cases, etc... <br>
 
 #### <ins>Meeting Times</ins>
+22 March 2021 - 0 hours and 30 minutes - entire group. <br>
+29 March 2021 - 1 hours and 00 minutes - entire group. <br>
 
 #### <ins>Actual Time Spent</ins>
-
+31 March 2021 - 4 hours and 30 minutes - entire group.<br> 
+01 April 2021 - 2 hours and 15 minutes - entire group. <br>
+02 April 2021 - 3 hours and 30 minutes - entire group.<br>
+03 April 2021 - 2 hours and 30 minutes - entire group.<br>
+04 April 2021 - 9 hours and 28 minutes - entire group.<br>
