@@ -25,6 +25,8 @@
 #### <ins>Release Planning</ins>
 For milestone 5, our release planning entails first prioritizing the features annotated in the requirements document and implementing a game class with an observer pattern to update the relevant states of the other classes. We want to ensure that these features are implemented with regard to high cohesion and loose coupling. Our second priority is to start implementing a sufficient main method to start testing inter-class communication to identify potential edge cases we have yet to account for, as well as a CLI interface.
 
+Additionally, we decided to add our 'nuke' feature. This is a feature that acts as a mercy rule for a play that is getting dominated by its opponent. If a player gets a hit-streak of 5, the nuke feature is activated. The player can then deploy the nuke and end the game; similar to call of duty where a player that gets a 20-kill streak gets the nuke. This introduces more complexity and more state-tracking of classes; however, we think it is a fun feature to implement.
+
 #### <ins>Iteration Planning</ins>
 We've found coding in a group of four effective so we'll continue this practice as our project becomes more complex. Currently, we all get on zoom and work on the code in a round-robin fashion this way one group member is coding but has the eyes and assistance of three other members. This approach combined with TDD has allowed us to resolve bugs quickly and effectively. 
 
@@ -33,6 +35,7 @@ We will continue to practice TDD while implementing the new requirements. Additi
  
 # <ins>Risk Assessment</ins>
 #### <ins>Project Risks</ins>
+Right now, the biggest project risk is accounting for all the possible user interactions and handling the respective interactions via bounds checkings, error handling, etc... We spent most of this milestone trying to get a working MVP. Now we have to focus on bounds checking and error handling.
 
 #### <ins>Risks No longer Relevant</ins>
 We did some major refactoring and continue to do more, but we can't think of any risks that are no longer relevant because the project is becoming increasingly complex.
