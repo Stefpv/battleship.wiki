@@ -53,9 +53,9 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 
 # <ins>Time Logs</ins>
 #### <ins>Time Esimtates</ins>
-12 hours - General refactoring
-12 hours - implementing game class with observer pattern
-06 hours - Tests, error handling, edge cases, etc... 
+12 hours - General refactoring <br>
+12 hours - implementing game class with observer pattern <br>
+06 hours - Tests, error handling, edge cases, etc... <br>
 
 #### <ins>Meeting Times</ins>
 
