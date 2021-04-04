@@ -23,10 +23,10 @@
 
 # <ins>Planning Game</ins>
 #### <ins>Release Planning</ins>
-
+For milestone 5, our release planning entails first prioritizing the features annotated in the requirements document and implementing a game class with an observer pattern to update the relevant states of the other classes. We want to ensure that these features are implemented with regard to high cohesion and loose coupling. Our second priority is to start implementing a sufficient main method to start testing inter-class communication to identify potential edge cases we have yet to account for, as well as a CLI interface.
 
 #### <ins>Iteration Planning</ins>
-
+We've found coding in a group of four effective so we'll continue this practice as our project becomes more complex. Currently, we all get on zoom and work on the code in a round-robin fashion this way one group member is coding but has the eyes and assistance of three other members. This approach combined with TDD has allowed us to resolve bugs quickly and effectively. 
 
 #### <ins>Summary</ins> 
 We will continue to practice TDD while implementing the new requirements. Additionally, we are setting up additional git branches for testing inter-class communication. Last, we want to ensure that our system reflects OOAD practices and standards as the system continues to scale.
