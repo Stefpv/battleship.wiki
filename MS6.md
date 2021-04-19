@@ -25,10 +25,10 @@
 
 # <ins>Planning Game</ins>
 #### <ins>Release Planning</ins>
-We wanted to focus on refactoring major code smells, debugging edge cases in our backend, and implementing a new frontend for the final milestone. We agreed to continue with our four-person coding sessions, where one team member codes and screen shares until they hit a wall of fatigue, and then we pass off the baton to the next team member. 
+We wanted to focus on refactoring major code smells, debugging edge cases in our backend, and implementing a new frontend for the final milestone. We agreed to continue with our four-person coding sessions, where one team member codes and shares their screen until they hit a wall of fatigue, and then we pass off the baton to the next team member. 
 
 #### <ins>Iteration Planning</ins>
-To re-iterate from our last milestone, we've found coding in a group of four effective so we'll continue this practice as our project becomes more complex. Currently, we all get on zoom and work on the code in a round-robin fashion; this way, one group member is coding but has the eyes and assistance of three other members. This approach, combined with TDD, has allowed us to resolve bugs quickly and effectively. 
+To re-iterate from our last milestone, we've found coding in a group of four effective, so we'll continue this practice as our project becomes more complex. Currently, we all get on zoom and work on the code in a round-robin fashion; this way, one group member is coding but has the eyes and assistance of three other members. This approach, combined with TDD, has allowed us to resolve bugs quickly and effectively. 
 
 #### <ins>Summary</ins> 
 We will continue to practice TDD while implementing our frontend UI. Additionally, we are setting up additional git branches for testing inter-class communication. Last, we want to ensure that our system reflects OOAD practices and standards as the system continues to scale.
@@ -53,7 +53,12 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 
 # <ins>Time Logs</ins>
 #### <ins>Time Esimtates</ins>
+04 hours - General debugging
+04 hours - Refactoring major code smells
+12 hours - Implementing new frontend UI for the Battleship game.
 
-#### <ins>Meeting Times</ins>
-
-#### <ins>Actual Time Spent</ins>
+#### <ins>Meeting Times & Actual Time Spent</ins>
+15 April 2021 - 06 hours - Exploring frontend tools, debugging, refactoring.
+15 April 2021 - 01 hours - Working on the frontend design.
+15 April 2021 - 02 hours - General debugging and refactoring. 
+16 April 2021 - 02 hours - Working on the frontend, general debugging, and refactoring. 
