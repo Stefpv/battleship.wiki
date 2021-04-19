@@ -52,13 +52,13 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 * Make continuous backups of the master branch to have a copy of it to fall back on if necessary. 
 
 # <ins>Time Logs</ins>
-#### <ins>Time Esimtates</ins>
-04 hours - General debugging
-04 hours - Refactoring major code smells
-12 hours - Implementing new frontend UI for the Battleship game.
+#### <ins>Time Esimtates</ins><br>
+04 hours - General debugging<br>
+04 hours - Refactoring major code smells<br>
+12 hours - Implementing new frontend UI for the Battleship game.<br>
 
-#### <ins>Meeting Times & Actual Time Spent</ins>
-15 April 2021 - 06 hours - Exploring frontend tools, debugging, refactoring.
-15 April 2021 - 01 hours - Working on the frontend design.
-15 April 2021 - 02 hours - General debugging and refactoring. 
-16 April 2021 - 02 hours - Working on the frontend, general debugging, and refactoring. 
+#### <ins>Meeting Times & Actual Time Spent</ins><br>
+15 April 2021 - 06 hours - Exploring frontend tools, debugging, refactoring.<br>
+15 April 2021 - 01 hours - Working on the frontend design.<br>
+15 April 2021 - 02 hours - General debugging and refactoring.<br>
+16 April 2021 - 02 hours - Working on the frontend, general debugging, and refactoring.<br>
