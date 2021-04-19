@@ -15,6 +15,7 @@
 * Feedback <br>
 
 # <ins>User Stories Accomplished This Iteration</ins>
+* As new game developers, we want to ensure we have a well-designed UI for our game.
 * As battleship developers we want to add more interesting mechanics to our game. 
 * As we continue to learn about OOAD, we want to ensure our system does not violate any OOAD design principles.
 * As aspiring software developers, we want to ensure that our system meets the defined system requirements.
