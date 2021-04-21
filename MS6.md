@@ -63,3 +63,4 @@ Similar to the previous milestone, our risk mitigation strategy going forward is
 15 April 2021 - 02 hours - General debugging and refactoring.<br>
 16 April 2021 - 02 hours - Working on the frontend, general debugging, and refactoring.<br>
 17 April 2021 - 08 hours - Figuring out JavaFX, implementing frontend.<br>
+19 April 2021 - 08 hours - Abandoning JavaFX, switching to Laterna, continued implementing frontend.<br>
